@@ -1,0 +1,9 @@
+README.md
+setup.py
+tests/test_transit.py
+transitmodel/__init__.py
+transitmodel/transit.py
+transitmodel.egg-info/PKG-INFO
+transitmodel.egg-info/SOURCES.txt
+transitmodel.egg-info/dependency_links.txt
+transitmodel.egg-info/top_level.txt
