@@ -1,3 +1,4 @@
+
 # PHY 211 Final Project: Exoplanet Transit Modeling and Parameter Estimation
 
 ## Summary
@@ -21,3 +22,4 @@ Install:
 
 ```bash
 pip install -r requirements.txt
+
