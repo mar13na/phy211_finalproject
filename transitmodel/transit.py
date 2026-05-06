@@ -22,6 +22,8 @@ def model(time, depth, period, duration, t0):
     for n in range(10): # checks 10 possible transits
         center = t0+n*period # finds the center time of transits
         distance = time-center # how far from center of dip
+        # np.exp() creates smooth Gaussian shape
+        # distance**2 makes curve symmetric on both sides of center
         dip = depth*np.exp(-(distance**2)/(2*(duration/2)**2)) # curve centered at the transit, depth controls how deep lc is, duration controls width
         flux = flux-dip # subtracts dip from brightness
 
